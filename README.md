@@ -113,3 +113,5 @@ npm run dev
 
 <p align="center">Built with ❤️ for career transformation</p>
 # Ai-Learning-Path-Generator
+
+To clone the project "git clone https://github.com/AALReddy/AI-powered-Learning-path-generator"
